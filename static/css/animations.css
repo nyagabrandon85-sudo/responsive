@@ -1,0 +1,47 @@
+body{
+background-color:white;
+
+}
+#para{
+animation-name: myanimation;
+animation-duration:4s;
+animation-iteration-count:4;
+
+}
+@keyframes myanimation{
+0%{color:green}
+25%{color-maroon}
+50%{color-yellow}
+100%{color-purple}
+}
+#firefox{
+animation:3s 4;
+
+}
+@keyframes move{
+from{
+transform:translate(0)
+}
+to{
+transform:translate(800px)
+color:brown;
+}
+}
+#mydiv{
+background-color:chartreuse;
+height:200px;
+width:200px;
+animation:rotate 5s infinite;
+}
+@keyframes rotate{
+0%{
+transform:rotate(0deg);
+background-color:purple;
+}
+50%{
+transform:rotate(180deg);
+background-color:yellow;
+}
+100%{
+transform:rotate(360deg)}
+}
